@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.screen {
+    height: 50px;
+    width: 150px;
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+    padding: 0 10px;
+    font-size: 22px;
+    text-align: right;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.keys {
+    width: 250px;
+    display: grid;
+    grid-template-columns: repeat(4, 50px);
+    gap: 8px;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.CScreen {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn,
+.operator {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e9e9e9;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover,
+.operator:hover {
+    background-color: #d6d6d6;
+}
+
+.btn:active,
+.operator:active {
+    transform: scale(0.95);
+}
+
+.operator {
+    background-color: #ffd27f;
+}
+
+.operator:hover {
+    background-color: #ffbf4d;
+}
+
+.Casa {
+    background-color: #ff8a8a;
+}
+
+.Casa:hover {
+    background-color: #ff6b6b;
+}
